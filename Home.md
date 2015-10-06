@@ -2,4 +2,4 @@ JiffyLogger is a realtime logging utility that allows you to capture and view ev
 
 Ideal for field testing apps using CoreBluetooth with a connected peripheral. Below shows the screens/view controllers provided for in-app viewing of the logs and how exporting is incorportated.
 
-![Alt text](/ScreenShots/github-page-screenshots.png?raw=true "Example Usage")
+![Example Usage](https://github.com/jyaunches/JiffyLogger/blob/master/ScreenShots/github-page-screenshots.png)
