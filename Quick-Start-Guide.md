@@ -1,9 +1,11 @@
-With the JiffyLogger CocoaPod, an example app is provided to demonstrate usage.
+With the JiffyLogger CocoaPod, an example app is provided to demonstrate usage. Check that out if example apps are your thing.
 
 What JiffyLogger provides the ability to:
 
 1. Create different types of loggers with each storing their individual logs to separate files.
 2. Integrate a custom screen to view the logs for one particular logger. This screen incorporates the ability to trigger an export or a delete of that particular set of logs.
+
+This guide will review how to setup both of these features.
 
 ### Creating a Logger
 
@@ -35,3 +37,9 @@ You'll want to implement the methods that come along with the JFLogExportProtoco
     - (NSString *)messageBody;
 
 ### Viewing a Logger's logs
+
+It's as easy as instantiating the JFLogsViewController with the singleton instance of the logger you're interested in viewing.
+
+    JFLogsViewController *logsScreen = [[JFLogsViewController alloc] initWithLogger:[YourExampleLogger shared];
+    
+Once you have this, you can push it onto a navigation controller or embed it in another view. Whatever you need!
