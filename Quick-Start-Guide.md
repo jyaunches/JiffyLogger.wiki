@@ -7,6 +7,13 @@ What JiffyLogger provides the ability to:
 
 This guide will review how to setup both of these features.
 
+### Installation
+
+JiffyLogger is available through [CocoaPods](http://cocoapods.org). To install
+it, simply add the following line to your Podfile:
+
+    pod "JiffyLogger"
+
 ### Creating a Logger
 
 You create a new Logger by subclassing the base logger, JiffyLogger and having your version implement the JFLogExportProtocol protocol.
