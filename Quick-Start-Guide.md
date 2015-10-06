@@ -43,6 +43,10 @@ You'll want to implement the methods that come along with the JFLogExportProtoco
     - (NSString *)logDestinationEmail;
     - (NSString *)messageBody;
 
+### Logging entries
+
+    [[YourExampleLogger shared] log:@"a log entry"];
+
 ### Viewing a Logger's logs
 
 It's as easy as instantiating the JFLogsViewController with the singleton instance of the logger you're interested in viewing.
